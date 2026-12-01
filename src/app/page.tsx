@@ -1,4 +1,4 @@
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import ProfileHeader from "@/components/ProfileHeader";
 import ThemeToggle from "@/components/ThemeToggle";
 import { profile } from "@/data/profile";
@@ -16,9 +16,7 @@ export default function Home() {
 
       {/* 중간: 링크 카드 세로 배치 */}
       <nav aria-label="링크 목록" className="mt-12 flex flex-col gap-7">
-        {profile.links.map((link) => (
-          <LinkCard key={link.id} title={link.title} url={link.url} emoji={link.emoji} />
-        ))}
+        <LinkList links={profile.links} />
       </nav>
 
       {/* 하단: 와이어프레임의 "• • •" 표시 */}
